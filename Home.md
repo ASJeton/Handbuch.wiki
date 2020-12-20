@@ -10,9 +10,9 @@ Matthias Menningen [CC-BY-SA 4.0](https://github.com/ASJeton/Handbuch/blob/main/
 * [Ziel](1.-EINLEITUNG#ziel)
 ### 2. HISTORIE
 * [Konstruktion](2.-HISTORIE#Konstruktion)
-* [Fertigung/Lizenzen]
-* [Klassenvorschrift]
-* [RUMPFBAUWEISE]
+* [Fertigung/Lizenzen](2.-HISTORIE#fertigunglizenzen)
+* [Klassenvorschrift](2.-HISTORIE#klassenvorschrift)
+### RUMPFBAUWEISE
 Laminierformen	11
 Laminat	11
 Grundlaminat	11
