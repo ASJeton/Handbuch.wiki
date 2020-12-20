@@ -5,13 +5,13 @@ Matthias Menningen [CC-BY-SA 4.0](https://github.com/ASJeton/Handbuch/blob/main/
 ## Inhalt
 
 ### 1 EINLEITUNG
-* [Ein Handbuch für WEN?](1.-EINLEITUNG#ein-handbuch-für-wen)
-* [Überblick](1.-EINLEITUNG#Überblick)
-* [Ziel](1.-EINLEITUNG#ziel)
+* [Ein Handbuch für WEN?](1-EINLEITUNG#ein-handbuch-für-wen)
+* [Überblick](1-EINLEITUNG#Überblick)
+* [Ziel](1-EINLEITUNG#ziel)
 ### 2 HISTORIE
-* [Konstruktion](2.-HISTORIE#Konstruktion)
-* [Fertigung/Lizenzen](2.-HISTORIE#fertigunglizenzen)
-* [Klassenvorschrift](2.-HISTORIE#klassenvorschrift)
+* [Konstruktion](2-HISTORIE#Konstruktion)
+* [Fertigung/Lizenzen](2-HISTORIE#fertigunglizenzen)
+* [Klassenvorschrift](2-HISTORIE#klassenvorschrift)
 ### 3 RUMPFBAUWEISE
 * Laminierformen
 * Laminat
