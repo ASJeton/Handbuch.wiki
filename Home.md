@@ -4,205 +4,205 @@ Matthias Menningen [CC-BY-SA 4.0](https://github.com/ASJeton/Handbuch/blob/main/
 
 ## Inhalt
 
-### 1. EINLEITUNG
+### 1 EINLEITUNG
 * [Ein Handbuch für WEN?](1.-EINLEITUNG#ein-handbuch-für-wen)
 * [Überblick](1.-EINLEITUNG#Überblick)
 * [Ziel](1.-EINLEITUNG#ziel)
-### 2. HISTORIE
+### 2 HISTORIE
 * [Konstruktion](2.-HISTORIE#Konstruktion)
 * [Fertigung/Lizenzen](2.-HISTORIE#fertigunglizenzen)
 * [Klassenvorschrift](2.-HISTORIE#klassenvorschrift)
-### RUMPFBAUWEISE
-Laminierformen	11
-Laminat	11
-Grundlaminat	11
-Versteifungen	12
-Gewicht	12
-4	DAS RIGG	13
-Übersicht	13
-Mast	13
-Mastprofile	13
-Verjüngt oder unverjüngt	13
-Mastlänge	14
-Mastvermessung	14
-Die Meßmarke MVS	16
-Vorstag	17
-Saling	17
-Lümmel	17
-Großbaum	18
-Spinnakerbaum	18
-Profile	18
-Endbeschläge	18
-Klassenvorschrift	18
-Maße des stehendes Gutes	18
-Trapeze	19
-Allgemeines	19
-Länge	19
-Beidseitiges Trapez	19
-Endlostrapez	19
-Mastcontroller	20
-Innenlaufende Fallen	21
-Fockfall / Riggspannung	21
-Großfall	22
-Spifallsysteme	22
-Übersicht	22
-Spifalltalje	23
-Topnant/Niederholer	23
-Beschläge für Trimmschoten	25
-Segel	25
-Allgemeines	25
-Fockvermessung	25
-Großsegelvermessung	25
-Halsbändsel	25
-Spinnaker	25
-5	BESCHLÄGE	27
-Fockholepunkt	27
-Allgemeines	27
-Belegung	27
-Holepunkt auf Schiene	27
-Freifliegender Holepunkt mit Luv-Verstellung	29
-Holepunkt auf der serienmäßigen Schiene	30
-Großschotführung	31
-Belegung	31
-Traveller oder Drahtdreieck	32
-Boote ohne Traveller	32
-Heckgroßschotführung	32
-Die Talje	33
-Spinnakerschot	34
-Führung	34
-Barberholer	34
-Belegung	34
-Schoten	35
-Material	35
-Längen	35
-Schotrollen	36
-Schwert	36
-Übersicht	36
-Stabilität/Haltbarkeit	36
-Material	38
-Dicke	38
-Umriß	38
-Profil	38
-Gewicht	39
-Führung des Schwertes	39
-Schwertfall	40
-Schwertlippen	41
-Ruder/Ruderanlage	42
-Umriß	42
-Balancierung	42
-Profil	43
-Dicke	43
-Gewicht	43
-Material	43
-Ruderanlage	43
-Ruderbeschläge	43
-Trimmschoten	43
-Belegung	44
-Baumniederholer	45
-Cunningham	46
-Unterliekstrecker	47
-Fock-Cunningham	48
-6	UMBAUMASSNAMEN/BASTELANLEITUNGEN	49
-Mast vermessen	49
-Werkzeug	49
-Anleitung	49
-Umbau der Meßmarke MVS	49
-Material	49
-Werkzeug	50
-Anleitung	50
-Wenn man einen neuen Mast braucht...	50
-Fabrikate	50
-Mastcontroller mit Abstützung aufs Seitendeck	51
-Material	51
-Werkzeug	51
-Anleitung	51
-Fockholepunkt auf Schiene	52
-Material	52
-Werkzeug	52
-Vorarbeiten	52
-Festlegen der Position	53
-Einbauanleitung	53
-Freifliegender Holepunkt	54
-Material	54
-Werkzeug	54
-Anleitung	54
-Leeschotbelegung auf Originalschiene	55
-Material	55
-Anleitung	55
-Großschottisch	55
-Material	56
-Werkzeug	56
-Einbauanleitung Großschottisch A	56
-Einbauanleitung Großschottisch B	57
-Innenlaufendes Spifall/innenlaufender Topnant	57
-Material	57
-Anleitung	57
-Spifalltalje	58
-Material	58
-Anleitung	58
-Salingverstellung preiswert	59
-Material	59
-Werkzeug	59
-Anleitung	59
-Schwertkastenverstärkung	60
-Anleitung	60
-Reparatur aufgerissener Schwertkasten oder Scheuerleiste	61
-Der Schaden	61
-Anleitung	61
-Schwertführung	61
-Material	62
-Werkzeug	62
-Anleitung	62
-Schwertfallführung ohne Klemme	63
-Material	63
-Anleitung	63
-Verbesserung des Schwertes	64
-Schwertreparatur	64
-Einleitung	64
-Material	64
-Werkzeug	64
-Anleitung	65
-Andere Materialien	65
-Selbstbau von Sperrholzschwertern	65
-Umbau der Originalruderanlage	65
-Material	66
-Werkzeug	66
-Anleitung	66
-Trimmbank	67
-Material	67
-Werkzeug	67
-Anleitung	67
-Zuspachteln von Löchern/Gelcoatschäden	68
-Anleitung	68
-Knöpfe	69
-Umbau des JETONs zu einem Fahrtenboot	69
-7	TRIMM
-Einführung	71
-Grundeinstellung	71
-Steht der Mast gerade?	71
-Mastfall	72
-Riggspannung	73
-Mastkurve	73
-Verjüngter Mast	74
-Trimm auf dem Wasser	74
-Großsegel-Unterliekstrecker	74
-Baumniederholer Mast und Mastandrücker beim Drahtdreieck	74
-Gewichtstrimm längsschiffs	74
-Spinnaker	75
-8	ANHANG
-Über den Umriß von Tragflügeln	76
-Profile für Schwert und Ruder ihrer	77
-Für und wider Drahtdreieck beim JETON	78
-Adressen von Herstellern und Lieferanten	80
-Werften	80
-Zubehör	80
-Spezialbeschläge	81
-Bootsbaumaterialien	81
-Gelcoat	81
-Klebeharz	81
-Epoxidharz (Epoxy)	82
-Epoxyspachtel	82
-Glasmatte/Glasgewebe	82
-Kohlefasergewebe	82
-Holz	82
-Register	83
+### 3 RUMPFBAUWEISE
+* Laminierformen
+* Laminat
+  * Grundlaminat
+  * Versteifungen
+  * Gewicht
+### 4 DAS RIGG
+* [Übersicht](4-DAS-RIGG#Übersicht)
+* [Mast](4-DAS-RIGG#)
+  * [Mastprofile](4-DAS-RIGG#)
+  * [Verjüngt oder unverjüngt](4-DAS-RIGG#)
+  * [Mastlänge](4-DAS-RIGG#)
+  * [Mastvermessung](4-DAS-RIGG#)
+  * [Die Meßmarke MVS](4-DAS-RIGG#)
+  * [Vorstag](4-DAS-RIGG#)
+  * [Saling](4-DAS-RIGG#)
+  * [Lümmel](4-DAS-RIGG#)
+* [Großbaum](4-DAS-RIGG#)
+* [Spinnakerbaum](4-DAS-RIGG#)
+  * [Profile](4-DAS-RIGG#)
+  * [Endbeschläge](4-DAS-RIGG#)
+* [Klassenvorschrift](4-DAS-RIGG#)
+* [Maße des stehendes Gutes](4-DAS-RIGG#)
+* [Trapeze](4-DAS-RIGG#)
+  * [Allgemeines](4-DAS-RIGG#)
+  * [Länge](4-DAS-RIGG#)
+  * [Beidseitiges Trapez](4-DAS-RIGG#)
+  * [Endlostrapez](4-DAS-RIGG#)
+* [Mastcontroller](4-DAS-RIGG#)
+* [Innenlaufende Fallen](4-DAS-RIGG#)
+* [Fockfall / Riggspannung](4-DAS-RIGG#)
+* [Großfall](4-DAS-RIGG#)
+* [Spifallsysteme](4-DAS-RIGG#)
+  * [Übersicht](4-DAS-RIGG#)
+  * [Spifalltalje](4-DAS-RIGG#)
+* [Topnant/Niederholer](4-DAS-RIGG#)
+* [Beschläge für Trimmschoten](4-DAS-RIGG#)
+* [Segel](4-DAS-RIGG#)
+  * [Allgemeines](4-DAS-RIGG#)
+  * [Fockvermessung](4-DAS-RIGG#)
+  * [Großsegelvermessung](4-DAS-RIGG#)
+  * [Halsbändsel](4-DAS-RIGG#)
+  * [Spinnaker](4-DAS-RIGG#)
+### 5 BESCHLÄGE
+* [Fockholepunkt](5-BESCHLÄGE#)
+  * [Allgemeines](5-BESCHLÄGE#)
+  * [Belegung](5-BESCHLÄGE#)
+  * [Holepunkt auf Schiene](5-BESCHLÄGE#)
+  * [Freifliegender Holepunkt mit Luv-Verstellung](5-BESCHLÄGE#)
+  * [Holepunkt auf der serienmäßigen Schiene](5-BESCHLÄGE#)
+* [Großschotführung](5-BESCHLÄGE#)
+  * [Belegung](5-BESCHLÄGE#)
+  * [Traveller oder Drahtdreieck](5-BESCHLÄGE#)
+  * [Boote ohne Traveller](5-BESCHLÄGE#)
+  * [Heckgroßschotführung](5-BESCHLÄGE#)
+  * [Die Talje](5-BESCHLÄGE#)
+* [Spinnakerschot](5-BESCHLÄGE#)
+  * [Führung](5-BESCHLÄGE#)
+  * [Barberholer](5-BESCHLÄGE#)
+  * [Belegung](5-BESCHLÄGE#)
+* [Schoten](5-BESCHLÄGE#)
+  * [Material](5-BESCHLÄGE#)
+  * [Längen](5-BESCHLÄGE#)
+  * [Schotrollen](5-BESCHLÄGE#)
+* [Schwert](5-BESCHLÄGE#)
+  * [Übersicht](5-BESCHLÄGE#)
+  * [Stabilität/Haltbarkeit](5-BESCHLÄGE#)
+  * [Material](5-BESCHLÄGE#)
+  * [Dicke](5-BESCHLÄGE#)
+  * [Umriß](5-BESCHLÄGE#)
+  * [Profil](5-BESCHLÄGE#)
+  * [Gewicht](5-BESCHLÄGE#)
+  * [Führung des Schwertes](5-BESCHLÄGE#)
+  * [Schwertfall](5-BESCHLÄGE#)
+  * [Schwertlippen](5-BESCHLÄGE#)
+* [Ruder/Ruderanlage](5-BESCHLÄGE#)
+  * [Umriß](5-BESCHLÄGE#)
+  * [Balancierung](5-BESCHLÄGE#)
+  * [Profil](5-BESCHLÄGE#)
+  * [Dicke](5-BESCHLÄGE#)
+  * [Gewicht](5-BESCHLÄGE#)
+  * [Material](5-BESCHLÄGE#)
+  * [Ruderanlage](5-BESCHLÄGE#)
+  * [Ruderbeschläge](5-BESCHLÄGE#)
+* [Trimmschoten](5-BESCHLÄGE#)
+  * [Belegung](5-BESCHLÄGE#)
+  * [Baumniederholer](5-BESCHLÄGE#)
+  * [Cunningham](5-BESCHLÄGE#)
+  * [Unterliekstrecker](5-BESCHLÄGE#)
+  * [Fock-Cunningham](5-BESCHLÄGE#)
+### 6 UMBAUMASSNAMEN/BASTELANLEITUNGEN
+* [Mast vermessen](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Werkzeug](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Anleitung](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+* [Umbau der Meßmarke MVS](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Material](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Werkzeug](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Anleitung](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+* [Wenn man einen neuen Mast braucht...](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Fabrikate](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+* [Mastcontroller mit Abstützung aufs Seitendeck](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Material](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Werkzeug](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Anleitung](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+* [Fockholepunkt auf Schiene](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Material](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Werkzeug](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Vorarbeiten](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Festlegen der Position](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Einbauanleitung](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+* [Freifliegender Holepunkt](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Material](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Werkzeug](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Anleitung](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+* [Leeschotbelegung auf Originalschiene](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Material](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Anleitung](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+* [Großschottisch](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Material](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Werkzeug](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Einbauanleitung Großschottisch A](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Einbauanleitung Großschottisch B](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Innenlaufendes Spifall/innenlaufender Topnant](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Material](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Anleitung](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+* [Spifalltalje](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Material](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Anleitung](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+* [Salingverstellung preiswert](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Material](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Werkzeug](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Anleitung](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+* [Schwertkastenverstärkung](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Anleitung](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+* [Reparatur aufgerissener Schwertkasten oder Scheuerleiste](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Der Schaden](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Anleitung](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+* [Schwertführung](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Material](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Werkzeug](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Anleitung](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+* [Schwertfallführung ohne Klemme](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Material](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Anleitung](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+* [Verbesserung des Schwertes](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+* [Schwertreparatur](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Einleitung](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Material](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Werkzeug](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Anleitung](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Andere Materialien](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Selbstbau von Sperrholzschwertern](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+* [Umbau der Originalruderanlage](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Material](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Werkzeug](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Anleitung](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+* [Trimmbank](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Material](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Werkzeug](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Anleitung](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+* [Zuspachteln von Löchern/Gelcoatschäden](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+  * [Anleitung](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+* [Knöpfe](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+* [Umbau des JETONs zu einem Fahrtenboot](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN#)
+### 7 TRIMM
+* [Einführung](7-TRIMM#)
+* [Grundeinstellung](7-TRIMM#)
+  * [Steht der Mast gerade?](7-TRIMM#)
+  * [Mastfall](7-TRIMM#)
+  * [Riggspannung](7-TRIMM#)
+* [Mastkurve](7-TRIMM#)
+  * [Verjüngter Mast](7-TRIMM#)
+* [Trimm auf dem Wasser](7-TRIMM#)
+  * [Großsegel-Unterliekstrecker](7-TRIMM#)
+* [Baumniederholer Mast und Mastandrücker beim Drahtdreieck](7-TRIMM#)
+  * [Gewichtstrimm längsschiffs](7-TRIMM#)
+  * [Spinnaker](7-TRIMM#)
+### 8 ANHANG
+* [Über den Umriß von Tragflügeln](8-ANHANG#)
+* [Profile für Schwert und Ruder ihrer](8-ANHANG#)
+* [Für und wider Drahtdreieck beim JETON](8-ANHANG#)
+* [Adressen von Herstellern und Lieferanten](8-ANHANG#)
+  * [Werften](8-ANHANG#)
+  * [Zubehör](8-ANHANG#)
+  * [Spezialbeschläge](8-ANHANG#)
+* [Bootsbaumaterialien](8-ANHANG#)
+  * [Gelcoat](8-ANHANG#)
+  * [Klebeharz](8-ANHANG#)
+  * [Epoxidharz (Epoxy)](8-ANHANG#)
+  * [Epoxyspachtel](8-ANHANG#)
+  * [Glasmatte/Glasgewebe](8-ANHANG#)
+  * [Kohlefasergewebe](8-ANHANG#)
+  * [Holz](8-ANHANG#)
+### Register
