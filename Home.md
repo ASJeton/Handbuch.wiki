@@ -4,8 +4,8 @@ Matthias Menningen CC-BY-SA 4.0
 
 ## Inhalt
 
-### [1. EINLEITUNG](1. EINLEITUNG)
-  * Ein Handbuch für WEN?
+### 1. EINLEITUNG
+  * [Ein Handbuch für WEN?](1.-EINLEITUNG#ein-handbuch-für-wen)
   * Überblick
   * Ziel
 ### [2. HISTORIE](2. HISTORIE)
