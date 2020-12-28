@@ -63,8 +63,9 @@ Die Mastvermessung ist in der Abb. 4-1 angegeben. Es sei darauf hingewiesen, da�
 * Höhe des Spibaumauges über M0
 **Achtung:** An den Ermat- und Klepper-Masten ist der Beschlag zum Anbringen der Wanten, Trapeze und des Vorstages ist mit einer Schraube befestigt. Die optimale Position dieser Schraube ist 25 mm unterhalb der Meßmarke MVS (Abb. 4-2a). In der Abbildung ist der Vorstag nicht, wie beim Originalmast am Vorstaghänger befestigt, sondern einfach
 
-![image004](https://user-images.githubusercontent.com/76402452/103243547-84dea480-495a-11eb-987d-865bf635d4b7.gif)
-
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/76402452/103243547-84dea480-495a-11eb-987d-865bf635d4b7.gif">
+</p>
 Abb. 4-1 Mastvermessung
 
 durch ein kleines Langloch in den Mast geführt und innen mit einer Pressung fixiert. Diese Lösung eignet sich besonders für die alten Vorstaghänger, wenn eine Rollfock gefahren werden soll, da bei diesen Fockvorliek und Vorstag sehr dicht beieinander liegen. Entschließt man sich das Fockfall im Mast zu führen, kann man auf den Vorstaghänger ganz verzichten. Bei Masten mit T-Terminals sollten die Langlöcher für die Wanten so angebracht sein, daß der Angriffspunkt 50 mm unter der Meßmarke MVS liegt. Die Trapezdrähte sollten direkt an der Marke angreifen (Abb. 4-2b).
