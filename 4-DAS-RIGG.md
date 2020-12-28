@@ -63,7 +63,7 @@ Die Mastvermessung ist in der Abb. 4-1 angegeben. Es sei darauf hingewiesen, da�
 * Höhe des Spibaumauges über M0
 **Achtung:** An den Ermat- und Klepper-Masten ist der Beschlag zum Anbringen der Wanten, Trapeze und des Vorstages ist mit einer Schraube befestigt. Die optimale Position dieser Schraube ist 25 mm unterhalb der Meßmarke MVS (Abb. 4-2a). In der Abbildung ist der Vorstag nicht, wie beim Originalmast am Vorstaghänger befestigt, sondern einfach
 
-![Mastvermessung](image004.gif)
+![image004](https://user-images.githubusercontent.com/76402452/103243547-84dea480-495a-11eb-987d-865bf635d4b7.gif)
 
 Abb. 4-1 Mastvermessung
 
