@@ -60,23 +60,26 @@ Die Mastvermessung ist in der Abb. 4-1 angegeben. Es sei darauf hingewiesen, da�
 * Höhe der Saling über M0
 * Umlenkung/Austritt des Topnanten am Mast
 * Höhe des Spibaumauges über M0
+
 **Achtung:** An den Ermat- und Klepper-Masten ist der Beschlag zum Anbringen der Wanten, Trapeze und des Vorstages ist mit einer Schraube befestigt. Die optimale Position dieser Schraube ist 25 mm unterhalb der Meßmarke MVS (Abb. 4-2a). In der Abbildung ist der Vorstag nicht, wie beim Originalmast am Vorstaghänger befestigt, sondern einfach
 
 ![4-1 Mastvermessung](images/4-1-mastvermessung.gif)
-Abb. 4-1 Mastvermessung
+
+**Abb. 4-1 Mastvermessung**
 
 durch ein kleines Langloch in den Mast geführt und innen mit einer Pressung fixiert. Diese Lösung eignet sich besonders für die alten Vorstaghänger, wenn eine Rollfock gefahren werden soll, da bei diesen Fockvorliek und Vorstag sehr dicht beieinander liegen. Entschließt man sich das Fockfall im Mast zu führen, kann man auf den Vorstaghänger ganz verzichten. Bei Masten mit T-Terminals sollten die Langlöcher für die Wanten so angebracht sein, daß der Angriffspunkt 50 mm unter der Meßmarke MVS liegt. Die Trapezdrähte sollten direkt an der Marke angreifen (Abb. 4-2b).
 
 ![4-2Anschlag Vorstag, Wanten und  Trapezdrähte, a. Wantenhänger, b. mit Terminals](images/4-2-anschlag-vorstag-wanten-und-trapezdraehte.gif)
-Abb. 4-2Anschlag Vorstag, Wanten und  Trapezdrähte,
-a. Wantenhänger, b. mit Terminals
+
+**Abb. 4-2Anschlag Vorstag, Wanten und  Trapezdrähte, a. Wantenhänger, b. mit Terminals**
 
 ### Die Meßmarke MVS
 Bei älteren Booten ist die Meßmarke MVS, d.h. der Punkt am Mast, wo Vorstag, Wanten, Fockfallrolle und Trapezdrähte angeschlagen sind, 100-200 mm tiefer als sie nach der jetzt gültigen Klassenvorschrift sein darf. Maße, die zur Meßmarke MVS passen müssen, (MSP, Salinghöhe, Spibaumauge) sind dadurch ebenfalls zu tief. Mit der Einführung des Klepper-Mastes die Marke MVS auf 5260 mm über M0, d.h. 1700 mm unter MII (am Masttop) gesetzt und die Klassenvorschrift entsprechend geändert.
 Dieses neue Maß ist am Wind erheblich günstiger.
 
 ![4-3 Effekt der versetzten Meßmake MVS](images/4-3-effekt-der-versetzten-messmarke-mvs.gif)
-Abb. 4-3 Effekt der versetzten Meßmake MVS
+
+**Abb. 4-3 Effekt der versetzten Meßmake MVS**
 
 Warum?
 
@@ -172,8 +175,9 @@ Die von Klepper benutzten Bügel der Endlostrapeze waren völlig ungeeignet. Die
 * Die Talje zum Verstellen des Trapezes sollte über dem Bügel angebracht sein. Sonst kommt der Bügel mitunter zu hoch, und die Rolle kann in der Wende unter dem Großbaum hängen bleiben.
 Von der Firma FICO (...) gibt es ein sehr schönes Endlostrapez. Statt des Originalgummis sollte man jedoch ein Gummi mit 6 mm Ø einziehen.
 
-![Abb. 4-4	Endlostrapez](images/4-4-endlostrapez.gif)
-Abb. 4-4	Endlostrapez
+![Abb. 4-4 Endlostrapez](images/4-4-endlostrapez.gif)
+
+**Abb. 4-4 Endlostrapez**
 
 ## Mastcontroller
 Alle neueren Schiffe sind mit einer seitlichen Mastführung, Mastcontroller genannt ausgerüstet. Dieses System hat sich bewährt und hat den früher üblichen Diamond verdrängt.
@@ -183,8 +187,9 @@ Der von Klepper und Gruben serienmäßig eingebaute Mastcontroller ist aus Niro-
 Hans Spannheimer hat als Erster einen sehr guten Mastcontroller mit Abstützung auf das Seitendeck gebaut. Seine Konstruktion ist sicher als die optimale Lösung für den JETON anzusehen. Leider ist sie für die Serienfertigung zu aufwendig. Eine einfachere Konstruktion ist in Abb. 4-5 angegeben. Dieser Mastcontroller ist in den Booten der Berliner Serie und denen von Robert Franz serienmäßig eingebaut. Zur seitlichen Führung werden Leisten auf beiden Seiten des Mastes in den Mastcontroller gelegt. Der Mast sollte mit einer Mastmanschette versehen sein.
 Die Vor-/achterliche Biegung des Mastes sollte nach vorne begrenzt werden. Dies kann entweder durch Keile geschehen, die in den Mastcontroller zwischen Mast und die davorliegende Querstrebe gesteckt werden, oder durch einen Mastandrücker, der auf den Querstreben des Mastcontroller montiert wird (Abb. 4-5).
 
-![Abb. 4-5	Mastcontroller, Keile, Mastandrücker](images/4-5-mastcontroller-keile-mastandruecker.gif)
-Abb. 4-5	Mastcontroller, Keile, Mastandrücker
+![Abb. 4-5 Mastcontroller, Keile, Mastandrücker](images/4-5-mastcontroller-keile-mastandruecker.gif)
+
+**Abb. 4-5 Mastcontroller, Keile, Mastandrücker**
 
 ## Innenlaufende Fallen
 Alle Masten von Ermat, Klepper und Gruben haben außenlaufende Fallen. Die Markenmasten von Superspars und Proctor sind nur mit innenlaufenden Fallen zu haben.
@@ -199,7 +204,8 @@ Die Riggspannung, die Spannung auf den Wanten und dem Fockfall/Liektau wird beim
 Die Riggspannung sollte der Windstärke entsprechend eingestellt werden. Sie darf während des Segelns getrimmt werden. Dazu haben neuere Boote einen Bierkasten, der an der Vorderseite des Mastes montiert ist. Die Bierkastenschot ist vom Cockpit aus zu bedienen. Ältere Boote haben nur eine Lochschiene mit Spannhaken, so daß die Riggspannung während des Segelns nicht verstellt werden kann. Bei mehreren Booten hat sich eine am Schwertkasten frei laufende Talje bewährt (Abb. 4-6, Zur Befestigung der Enden werden Knöpfe benutzt, [Kapitel 6](6-UMBAUMASSNAMEN-BASTELANLEITUNGEN)).
 
 ![Abb. 4-6 Talie für die Riggspannung](images/4-6-talie-fuer-die-riggspannung.gif)
-Abb. 4-6 Talie für die Riggspannung
+
+**Abb. 4-6 Talie für die Riggspannung**
 
 Keins der angegebenen Systeme läßt eine Einstellung der Riggspannung von ganz lose bis auf den Maximalwert zu. Die Länge des Fockfalls ist also so zu bemessen, daß das Rigg beim Einhängen schon eine gewisse Vorspannung erhält. Ohne Spannung auf den Wanten sollten noch ca. 7 cm fehlen, um das Fockfall auf den Haken zu bringen.
 
@@ -209,9 +215,11 @@ Die meisten JETON-Masten haben einen Schlüssellochbeschlag am Masttop in den da
 Dieses System kann bei innenlaufendem Großfall natürlich nicht benutzt werden. Hier eignet sich die Belegung auf einer Hakenschiene am Mast unten (Abb. 4-7).
 
 ![Abb. 4-7 Hakenschiene für Großfall](images/4-7-hakenschiene-fuer-grossfall.gif)
-Abb. 4-7 Hakenschiene für Großfall
+
+**Abb. 4-7 Hakenschiene für Großfall**
 
 ## Spifallsysteme
+
 ### Übersicht
 JETONs von Klepper oder Gruben haben serienmäßig keine Beschläge, die eine vernünftige Spifallführung erlauben. Wenigstens ist eine Rolle in der Nähe des Mastfußes anzubringen, die das Spifall nach hinten umlenkt. Besser ist ein im Mast laufendes Spifall, wie es bei den Superspars- und Proctor-Masten standardmäßig eingebaut ist. Das Fall tritt dabei über eine Rolle im Mastfuß oder ein seitliches Langloch am Mast aus. Die Ermat- oder Klepper-Masten können relativ leicht umgebaut werden (Kapitel 6).
 
@@ -221,7 +229,8 @@ Das Spifall kann dann an einer der Klemmen an der Travellerabstützung belegt we
 Die Spifalltalje ist eine Einrichtung, die einerseits dafür sorgt, daß das Spifall ordentlich aufgeschossen ist, wenn der Spi oben ist und andererseits ermöglicht, den Spi extrem schnell zu hissen. Das System hat sich auf vielen Booten bestens bewährt. Damit es auch reibungslos funktioniert, müssen einige Kleinigkeiten berücksichtigt werden.
 
 ![Abb. 4-8 Die Spifalltalje](images/4-8-die-spifalltalje.gif)
-Abb. 4-8 Die Spifalltalje
+
+**Abb. 4-8 Die Spifalltalje**
 
 Funktion: Das Spifall wird mit einer Rolle am Mast nach hinten umgelenkt und läuft dann in die Talje (Abb. 4-8). Die eine Rolle der Talje ist mit einer Fenderöse am schrägen Querschott befestigt, die andere (mit Hundsfott) ist an einem Holetampen befestigt, der auf einer Curryklemme an der Travellerabstützung zu belegen ist. Das Ende des Spifalls wird am Hundsfott angeknotet. Es handelt sich um eine umgekehrte Talje. Um den Spi zu hissen, braucht man also die fünffache Kraft, aber nur ein Fünftel des Weges. Zieht man am Holetampen, kann man mit einem Griff den Spi am Mast hochschießen lassen. Dies geht auch leicht genug, denn so schnell ist kein Druck im Spi.
 
@@ -255,6 +264,7 @@ Unterschiede gibt es bei der Belegung des Topnanten. Es werden drei Systeme benu
 Die Trimmschoten, die vom Mast kommen, müssen am Mastfuß umgelenkt werden. Die Montage von Umlenkrollen auf dem Doppelboden mit Hilfe von Fenderösen wie das auf Abb. 5-11 zu sehen ist bei Klepper oder Gruben-Booten nicht zu empfehlen, da keine Aluminiumbleche einlaminiert sind. Umlenkrollen müssen deshalb am Mast montiert werden. Dies macht man am besten mit Popnieten oder selbstschneidenden Schrauben. Ein Beispiel für die Trimmschotenführung am Klepper/Ermat-Mast zeigt Abb. 5-11. Liegende Rollen wie auf der Abb. 4-8 können ebenfalls benutzt werden.
 
 ## Segel
+
 ### Allgemeines
 Das Thema Segel hier in Breite zu diskutieren, sprengt den Umfang dieses Buches. Es sollen nur einige technische Dinge erwähnt werden.
 
