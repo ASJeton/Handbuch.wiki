@@ -236,8 +236,9 @@ Das von Klepper und Gruben serienmäßig angebotene Topnant/Niederholersystem wi
 * Korrektes in einer eingestellten Höhe Halten des Spibaumes. Er darf ein Absacken des Baumes nicht möglich machen, da dabei die Lieken des Spis zumachen.
 * In der Bö sollte der Spi die Möglichkeit haben überschüssige Kraft abzulassen, dies erreicht man, indem der Baum bis zu einem Anschlag hin elastisch steigen kann. Ein heute auf Regattabooten übliches Topnantsystem ist in Abb. 4-9 dargestellt.
 
-![Abb. 4-9 Topnant/Niederholersystem](4-9-topnant-niederholersystem.gif)
-Abb. 4-9 Topnant/Niederholersystem
+![Abb. 4-9 Topnant/Niederholersystem](images/4-9-topnant-niederholersystem.gif)
+
+**Abb. 4-9 Topnant/Niederholersystem**
 
 Der Topnant läuft über eine Rolle etwa in Salinghöhe am Mast hinunter, wird am Mastfuß umgelenkt und wird irgendwie belegt. Er dient zum Verstellen des Systems. Der Niederholer wird in der Nähe des Mastfußes nach hinten umgelenkt und geht in einen Gummistropp über, der irgendwo, z. B. an der Travelleabstützung oder am Schwertkasten. B. mit Hilfe eine Knopfes (Kapitel 6) festgelegt wird. Wo Niederholer und Gummistropp zusammengeknotet sind, wird ein Anschlag (Kugel) angebracht, der so eingestellt wird, daß der Baum ca. 10 cm höher steigen kann, als die üblicherweise höchste gefahrene Position.
 
